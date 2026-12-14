@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Eezy WiFi</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon-512.png">
+</head>
+<body>
+<nav class="lang"><a href="install.html">EN</a> · <a href="pl/install.html">PL</a> · <a href="lt/install.html">LT</a></nav>
+<h1>Install Eezy WiFi</h1>
+<p><a href="./">← Eezy WiFi home</a></p>
+
+<h2>1. Download</h2>
+<p>Download the latest <code>.apk</code> from
+<a href="https://github.com/threetoedlabs/eezywifi/releases/latest">GitHub Releases</a>.
+Each release lists a SHA-256 checksum — you can verify the file
+matches before installing. Android's Play Protect scan is a malware
+check, not a guarantee; the checksum and signing certificate
+(on the <a href="./">home page</a>) are the real proof.</p>
+
+<h2>2. Allow installing</h2>
+<p>Tap the downloaded file. Android will ask whether your browser
+may install apps — allow it for this install. If Play Protect asks,
+choose “Install anyway” / “More details → Install anyway”. This is
+normal for apps installed outside Google Play.</p>
+
+<h2>3. First setup</h2>
+<ol>
+<li>Open Eezy WiFi, pick your account type (EE, BT or BT Business).</li>
+<li>Enter the same login you use on the hotspot sign-in page.</li>
+<li>Tap “Save &amp; switch on” and work through the checklist —
+each row taps through to the right setting.</li>
+</ol>
+<p>Allow notifications (you are only alerted if a sign-in fails) and
+the location permission if asked: Android requires it before an app
+may read the name of the WiFi network you joined. Your location is
+never read or sent.</p>
+
+<h2>4. Battery</h2>
+<p>Set Eezy WiFi battery use to <strong>Unrestricted</strong>
+(the checklist row takes you there), or Android may stop the
+watcher in the background and sign-in will not happen.</p>
+
+<h2>5. Adblocker or VPN?</h2>
+<p>If you use an adblocker or VPN app (for example AdGuard), exclude
+Eezy WiFi in it, or it can block the hotspot sign-in. In AdGuard:
+Settings → Filtering → Network → Excluded apps → add Eezy WiFi, then
+restart AdGuard protection. Other VPNs have a similar
+“split tunnelling / excluded apps” list — add Eezy WiFi there.
+The app's checklist tells you if this step is still needed.</p>
+
+<h2>6. Updates</h2>
+<p>New versions install over the top and keep your saved logins —
+every release is signed with the same key. To be told about updates
+automatically, install <a href="https://obtainium.imranr.dev/">Obtainium</a>,
+add <code>https://github.com/threetoedlabs/eezywifi</code>, and it
+will watch GitHub Releases for you. Or just check Releases yourself.</p>
+
+<h2>Something wrong?</h2>
+<p>In the app: Details → Send log, and email it to
+<a href="mailto:eezywifi@gmail.com">eezywifi@gmail.com</a>. The log
+is redacted automatically — passwords are removed.
+<strong>Never send your password.</strong> See also the
+<a href="faq.html">FAQ</a>.</p>
+<footer>Unofficial app — not affiliated with or endorsed by EE or BT.</footer>
+</body>
+</html>
