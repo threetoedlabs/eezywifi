@@ -2,6 +2,13 @@
 
 All notable changes to Eezy WiFi, written for users.
 
+## [0.6.4] — 2026-12-14
+
+- Send log now pre-addressed to the support email (eezywifi@gmail.com).
+- Details now shows the support email.
+- Download: [Download Eezy WiFi v0.6.4](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.4/EezyWiFi-v0.6.4.apk)
+- APK SHA-256: `3a7134e62ea8cd6c4fc7c80430201824585fbfd1e2352432d096d8161b4252ac`
+
 ## [0.6.3] — 2026-12-14
 
 - SMS-code support: when EE asks for a code sent by text message, Eezy WiFi now asks you to type the code. Eezy never reads your SMS messages.
