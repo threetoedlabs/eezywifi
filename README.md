@@ -21,9 +21,11 @@ WiFi access by itself.
 
 ## Download
 
-Get the latest APK from the [Releases](https://github.com/threetoedlabs/eezywifi/releases/latest)
-page (all releases: https://github.com/threetoedlabs/eezywifi/releases), then follow the [install guide](install.html). Updates install
-over the top — every release is signed with the same key.
+[Download Eezy WiFi v0.6.2](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.2/EezyWiFi-v0.6.2.apk) (direct APK),
+then follow the [install guide](install.html). Updates install
+over the top — every release is signed with the same key.  
+
+Obtainium can watch GitHub releases for updates.
 
 Signing certificate SHA-256:
 
