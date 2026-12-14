@@ -1,0 +1,4 @@
+body{font-family:system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:1.2rem;line-height:1.55;color:#17252b;background:#f7fbfb}
+h1{color:#0b5563} a{color:#0b6e7e} .lang{float:right} .card{background:#fff;border:1px solid #d7e6e8;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
+.btn{display:inline-block;background:#0b6e7e;color:#fff;padding:.7rem 1.2rem;border-radius:10px;text-decoration:none;font-weight:600}
+code{word-break:break-all} footer{color:#5a6d72;font-size:.9rem;margin-top:2rem} img.icon{width:96px;height:96px}
