@@ -21,7 +21,7 @@ WiFi access by itself.
 
 ## Download
 
-[Download Eezy WiFi v0.6.2](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.2/EezyWiFi-v0.6.2.apk) (direct APK),
+[Download Eezy WiFi v0.6.3](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.3/EezyWiFi-v0.6.3.apk) (direct APK),
 then follow the [install guide](install.html). Updates install
 over the top — every release is signed with the same key.  
 
