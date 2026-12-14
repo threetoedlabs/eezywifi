@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalacja Eezy WiFi</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/icon-512.png">
+</head>
+<body>
+<nav class="lang"><a href="../install.html">EN</a> · <a href="install.html">PL</a> · <a href="../lt/install.html">LT</a></nav>
+<h1>Instalacja Eezy WiFi</h1>
+<p><a href="./">← Strona główna Eezy WiFi</a></p>
+
+<h2>1. Pobieranie</h2>
+<p>Pobierz najnowszy plik <code>.apk</code> z
+<a href="https://github.com/threetoedlabs/eezywifi/releases/latest">GitHub Releases</a>.
+Przy każdej wersji podana jest suma kontrolna SHA-256 — możesz
+sprawdzić, czy plik się zgadza. Skanowanie Play Protect to kontrola
+antywirusowa, a nie gwarancja; prawdziwym dowodem jest suma
+kontrolna i certyfikat podpisujący (na <a href="./">stronie głównej</a>).</p>
+
+<h2>2. Zezwolenie na instalację</h2>
+<p>Dotknij pobrany plik. Android zapyta, czy przeglądarka może
+instalować aplikacje — zezwól na tę instalację. Jeśli Play Protect
+zapyta, wybierz „Zainstaluj mimo to” / „Więcej szczegółów →
+Zainstaluj mimo to”. To normalne przy aplikacjach spoza Google Play.</p>
+
+<h2>3. Pierwsza konfiguracja</h2>
+<ol>
+<li>Otwórz Eezy WiFi i wybierz rodzaj konta (EE, BT albo BT Business).</li>
+<li>Wpisz te same dane, których używasz na stronie logowania hotspota.</li>
+<li>Dotknij „Zapisz i włącz” i przejdź listę kontrolną — każdy
+wiersz prowadzi do właściwego ustawienia.</li>
+</ol>
+<p>Zezwól na powiadomienia (alert tylko przy nieudanym logowaniu)
+oraz na uprawnienie lokalizacji, jeśli aplikacja o nie poprosi:
+Android wymaga go, zanim aplikacja może odczytać nazwę sieci WiFi.
+Twoja lokalizacja nigdy nie jest odczytywana ani wysyłana.</p>
+
+<h2>4. Bateria</h2>
+<p>Ustaw zużycie baterii Eezy WiFi na <strong>Bez ograniczeń</strong>
+(wiersz na liście kontrolnej prowadzi we właściwe miejsce), inaczej
+Android może zatrzymać aplikację w tle i logowanie nie nastąpi.</p>
+
+<h2>5. Adblocker albo VPN?</h2>
+<p>Jeśli używasz adblockera lub VPN (np. AdGuard), wyłącz w nim
+Eezy WiFi, inaczej może blokować logowanie do hotspota. W AdGuard:
+Ustawienia → Filtrowanie → Sieć → Wykluczone aplikacje → dodaj
+Eezy WiFi, potem uruchom ponownie ochronę AdGuard. Inne VPN-y mają
+podobną listę „dzielenie tunelu / wykluczone aplikacje” — dodaj tam
+Eezy WiFi. Lista kontrolna w aplikacji powie Ci, czy ten krok jest
+jeszcze potrzebny.</p>
+
+<h2>6. Aktualizacje</h2>
+<p>Nowe wersje instalują się na wierzchu i zachowują zapisane konta —
+każda wersja jest podpisana tym samym kluczem. Aby dowiadywać się o
+aktualizacjach automatycznie, zainstaluj
+<a href="https://obtainium.imranr.dev/">Obtainium</a>, dodaj
+<code>https://github.com/threetoedlabs/eezywifi</code> i aplikacja
+będzie pilnować nowych wersji na GitHubie. Możesz też sprawdzać
+Releases samodzielnie.</p>
+
+<h2>Coś nie działa?</h2>
+<p>W aplikacji: Szczegóły → Wyślij dziennik i wyślij go na
+<a href="mailto:eezywifi@gmail.com">eezywifi@gmail.com</a>. Log jest
+automatycznie oczyszczany — hasła są usuwane.
+<strong>Nigdy nie wysyłaj swojego hasła.</strong> Zobacz też
+<a href="faq.html">FAQ</a>.</p>
+<footer>Aplikacja nieoficjalna — niezwiązana z EE ani BT.</footer>
+</body>
+</html>
