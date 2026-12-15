@@ -2,6 +2,13 @@
 
 All notable changes to Eezy WiFi, written for users.
 
+## [0.6.6] — 2026-12-15
+
+- Fixed “Send log” and “Save log file” after many sends: old log copies are now cleaned up, and new log files use timestamped filenames.
+- Download: [Download Eezy WiFi v0.6.6](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.6/EezyWiFi-v0.6.6.apk)
+- APK SHA-256: `3916a785cb67c4592b1cfd9e092a91b7d923428b1542437b11927bbc62e00b0a`
+- VirusTotal: [0/65 detections](https://www.virustotal.com/gui/file/3916a785cb67c4592b1cfd9e092a91b7d923428b1542437b11927bbc62e00b0a)
+
 ## [0.6.5] — 2026-12-15
 
 - Calmer notifications with clear states: Ready, Connecting and Connected to EE.
