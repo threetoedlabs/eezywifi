@@ -2,6 +2,15 @@
 
 All notable changes to Eezy WiFi, written for users.
 
+## [0.6.5] — 2026-12-15
+
+- Calmer notifications with clear states: Ready, Connecting and Connected to EE.
+- If connecting is taking a while, the notification says “Having trouble connecting — still trying”, and the alert clears automatically on recovery.
+- Send log on the watcher is pre-addressed to eezywifi@gmail.com.
+- Download: [Download Eezy WiFi v0.6.5](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.5/EezyWiFi-v0.6.5.apk)
+- APK SHA-256: `6971cfd83883d8071ebed9f19d07c6ef173e0d79fe80fbfc906b2dacad2ed369`
+- VirusTotal: [0/65 detections](https://www.virustotal.com/gui/file/6971cfd83883d8071ebed9f19d07c6ef173e0d79fe80fbfc906b2dacad2ed369)
+
 ## [0.6.4] — 2026-12-14
 
 - Send log now pre-addressed to the support email (eezywifi@gmail.com).
