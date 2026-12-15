@@ -21,7 +21,7 @@ WiFi access by itself.
 
 ## Download
 
-[Download Eezy WiFi v0.6.5](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.5/EezyWiFi-v0.6.5.apk) (direct APK),
+[Download Eezy WiFi v0.6.6](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.6/EezyWiFi-v0.6.6.apk) (direct APK),
 then follow the [install guide](install.html). Updates install
 over the top — every release is signed with the same key.  
 
@@ -37,7 +37,7 @@ Each release also lists the APK's SHA-256 checksum. Android's Play
 Protect scan is a malware check, not a guarantee — the checksum and
 certificate above are how you verify you have the real build.
 
-VirusTotal scan (0/65, no vendor flagged it): https://www.virustotal.com/gui/file/6971cfd83883d8071ebed9f19d07c6ef173e0d79fe80fbfc906b2dacad2ed369
+VirusTotal scan (0/65, no vendor flagged it): https://www.virustotal.com/gui/file/3916a785cb67c4592b1cfd9e092a91b7d923428b1542437b11927bbc62e00b0a
 
 ## Privacy in one paragraph
 
