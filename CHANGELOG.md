@@ -2,6 +2,13 @@
 
 All notable changes to Eezy WiFi, written for users.
 
+## [0.6.7] — 2026-12-17
+
+- Quieter log: healthy connection probes are summarised hourly, so the shared log covers days.
+- Download: [Download Eezy WiFi v0.6.7](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.7/EezyWiFi-v0.6.7.apk)
+- APK SHA-256: `65faf50ffa539cc3704f2ee6d3135ab1a568abaf468a89525915778fdc70fcac`
+- VirusTotal: [0/65 detections](https://www.virustotal.com/gui/file/65faf50ffa539cc3704f2ee6d3135ab1a568abaf468a89525915778fdc70fcac)
+
 ## [0.6.6] — 2026-12-15
 
 - Fixed “Send log” and “Save log file” after many sends: old log copies are now cleaned up, and new log files use timestamped filenames.
