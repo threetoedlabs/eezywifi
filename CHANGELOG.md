@@ -2,6 +2,15 @@
 
 All notable changes to Eezy WiFi, written for users.
 
+## [0.6.8] — 2026-12-19
+
+- In-app update check: the app checks for a new version once a week and shows a plain banner when one is available.
+- Simpler first-run setup: one path, one fix at a time.
+- Fine-comb fixes: old log cleanup, redaction and a stuck alert.
+- Download: [Download Eezy WiFi v0.6.8](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.8/EezyWiFi-v0.6.8.apk)
+- APK SHA-256: `c26adaeda38c56d7b99d383ee8b801975a62831c10532bf3dac5ddb54f24f65a`
+- VirusTotal: [0/65 detections](https://www.virustotal.com/gui/file/c26adaeda38c56d7b99d383ee8b801975a62831c10532bf3dac5ddb54f24f65a)
+
 ## [0.6.7] — 2026-12-17
 
 - Quieter log: healthy connection probes are summarised hourly, so the shared log covers days.
