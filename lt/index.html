@@ -45,6 +45,6 @@ sekimo, niekas nesiunčiama automatiškai.
 Pagalba: <a href="mailto:eezywifi@gmail.com">eezywifi@gmail.com</a></p>
 <footer>Neoficiali programėlė — nesusijusi su EE ar BT ir jų
 nepatvirtinta. EE ir BT yra jų savininkų prekių ženklai.
-Šiame puslapyje nėra sekimo priemonių.</footer>
+Šiame puslapyje nėra analitikos ar reklaminių sekiklių — tik „GitHub“ atsisiuntimų skaitiklis (žr. Privatumas).</footer>
 <p id="download-count" hidden></p><script>fetch("https://api.github.com/repos/threetoedlabs/eezywifi/releases").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(releases){var n=0;releases.forEach(function(release){(release.assets||[]).forEach(function(asset){if(asset.name.endsWith(".apk"))n+=asset.download_count||0;});});var el=document.getElementById("download-count");el.textContent="Atsisiuntimų: "+n;el.hidden=false;}).catch(function(){});</script></body>
 </html>
