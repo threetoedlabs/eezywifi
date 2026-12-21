@@ -22,10 +22,17 @@ WiFi access by itself.
 ## Download
 
 [Download Eezy WiFi v0.6.8](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.8/EezyWiFi-v0.6.8.apk) (direct APK),
-then follow the [install guide](install.html). Updates install
+then follow the [install guide](https://threetoedlabs.github.io/eezywifi/install.html). Updates install
 over the top — every release is signed with the same key.  
 
 Obtainium can watch GitHub releases for updates.
+
+Requires Android 8.0 or later.
+
+APK SHA-256 (EezyWiFi-v0.6.8.apk):
+```
+c26adaeda38c56d7b99d383ee8b801975a62831c10532bf3dac5ddb54f24f65a
+```
 
 Signing certificate SHA-256:
 
@@ -46,11 +53,11 @@ Android Keystore. It is sent only to the EE/BT hotspot sign-in pages,
 over HTTPS, when a sign-in is needed — the same pages you would type
 it into yourself. No accounts with the developer, no ads, no
 analytics, no crash reporting, no tracking, nothing uploaded
-automatically. Full details: [privacy policy](privacy.html).
+automatically. Full details: [privacy policy](https://threetoedlabs.github.io/eezywifi/privacy.html).
 
 ## Help
 
-- [Install guide](install.html) · [FAQ](faq.html) · [Changelog](CHANGELOG.md)
+- [Install guide](https://threetoedlabs.github.io/eezywifi/install.html) · [FAQ](https://threetoedlabs.github.io/eezywifi/faq.html) · [Changelog](CHANGELOG.md)
 - Support: **eezywifi@gmail.com**
 - Bug reports: [GitHub Issues](https://github.com/threetoedlabs/eezywifi/issues)
   — please attach the app's redacted log (Details → Send log).
