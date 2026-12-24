@@ -21,7 +21,7 @@ WiFi access by itself.
 
 ## Download
 
-[Download Eezy WiFi v0.6.9](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.9/EezyWiFi-v0.6.9.apk) (direct APK),
+[Download Eezy WiFi v0.6.10](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.10/EezyWiFi-v0.6.10.apk) (direct APK),
 then follow the [install guide](https://threetoedlabs.github.io/eezywifi/install.html). Updates install
 over the top — every release is signed with the same key.  
 
@@ -29,9 +29,9 @@ Obtainium can watch GitHub releases for updates.
 
 Requires Android 8.0 or later.
 
-APK SHA-256 (EezyWiFi-v0.6.9.apk):
+APK SHA-256 (EezyWiFi-v0.6.10.apk):
 ```
-d9331636d95f0bb87f23e634ce402740b96442dc59b532843411fe22645975eb
+b23b61522e9073404f4e6174e5003ab2803afa16fc4bb2f26a0705016c08ab1c
 ```
 
 Signing certificate SHA-256:
@@ -44,7 +44,7 @@ Each release also lists the APK's SHA-256 checksum. Android's Play
 Protect scan is a malware check, not a guarantee — the checksum and
 certificate above are how you verify you have the real build.
 
-- VirusTotal scan for v0.6.9: pending.
+- VirusTotal scan for v0.6.10: pending.
 
 ## Privacy in one paragraph
 
