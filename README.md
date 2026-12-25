@@ -44,7 +44,7 @@ Each release also lists the APK's SHA-256 checksum. Android's Play
 Protect scan is a malware check, not a guarantee — the checksum and
 certificate above are how you verify you have the real build.
 
-- VirusTotal scan for v0.6.10: pending.
+- VirusTotal scan for v0.6.10: [0/66 detections](https://www.virustotal.com/gui/file/b23b61522e9073404f4e6174e5003ab2803afa16fc4bb2f26a0705016c08ab1c).
 
 ## Privacy in one paragraph
 
