@@ -8,7 +8,7 @@ All notable changes to Eezy WiFi, written for users.
 - Download: [Download Eezy WiFi v0.6.10](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.10/EezyWiFi-v0.6.10.apk) (Android 8.0+)
 - APK SHA-256: `b23b61522e9073404f4e6174e5003ab2803afa16fc4bb2f26a0705016c08ab1c`
 - Signing certificate SHA-256: `9D:2F:8F:0E:26:3E:50:EE:A5:DD:0E:12:84:7C:22:4C:37:01:3E:B0:1A:2C:45:C3:3C:73:F2:C6:80:1D:47:77`
-- VirusTotal scan for v0.6.10: pending.
+- VirusTotal scan for v0.6.10: [0/66 detections](https://www.virustotal.com/gui/file/b23b61522e9073404f4e6174e5003ab2803afa16fc4bb2f26a0705016c08ab1c).
 - Support: eezywifi@gmail.com. Unofficial app, not affiliated with EE or BT.
 
 ## [0.6.9] — 2026-12-24
