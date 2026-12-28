@@ -2,6 +2,16 @@
 
 All notable changes to Eezy WiFi, written for users.
 
+## [0.6.14] — 2026-12-28
+
+- Current release.
+- Download: [Download Eezy WiFi v0.6.14](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.14/EezyWiFi-v0.6.14.apk) (Android 8.0+, 340,713 bytes). Checksum file: [EezyWiFi-v0.6.14.apk.sha256](https://github.com/threetoedlabs/eezywifi/releases/download/v0.6.14/EezyWiFi-v0.6.14.apk.sha256), attached to the [v0.6.14 release](https://github.com/threetoedlabs/eezywifi/releases/tag/v0.6.14).
+- APK SHA-256: `b11c33faf5999dd4a9d62104320fe66235d155bd1ba552db248dba87c9e48987`
+- Signing certificate SHA-256: `9D:2F:8F:0E:26:3E:50:EE:A5:DD:0E:12:84:7C:22:4C:37:01:3E:B0:1A:2C:45:C3:3C:73:F2:C6:80:1D:47:77`
+- VirusTotal scan for v0.6.14: [0/66 detections](https://www.virustotal.com/gui/file/b11c33faf5999dd4a9d62104320fe66235d155bd1ba552db248dba87c9e48987).
+- Update check: the app checks GitHub at most once a week for a newer release and sends no WiFi credentials or personal data in that check.
+- Support: eezywifi@gmail.com. Unofficial app, not affiliated with EE or BT.
+
 ## [0.6.10] — 2026-12-24
 
 - Minor fixes and improvements.
